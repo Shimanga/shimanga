@@ -1,26 +1,25 @@
 # 👋🏽 Hi, My name is Shimanga Mubitana
 
-I’m a data enthusiast with a background in marketing and business strategy, exploring how data, climate risk, and financial modeling can transform agricultural markets in Africa.
+Shimanga Mubitana focuses on mathematical modelling, optimisation and data-driven decision-making under uncertainty. Her work applies quantitative methods to agricultural systems, food supply chains, commodity markets and operational decision problems.
 
 ![Image](https://github.com/user-attachments/assets/239ca821-bb8f-4930-88f3-27c30555f70f)
 
 ## 📁 My Portfolios
 
-**Data Analysis Portfolio**  
-👉 [Visit Site](https://github.com/Shimanga/Zambia-Soya-Beans-Export-Pulse)
+**Research Portfolio**  
+👉 [Visit Site]([https://shimanga.github.io/Research-portfolio/])
 
 **Marketing Portfolio**  
 👉 [Visit Site](https://shimanga.github.io/Marketing-Portfolio))
 
 ## 💼 What I Do
 
-- 📊 Analyze and visualize data using SQL, Excel, Tableau, and Python  
-- 🌱 Apply data insights to agriculture and agritech markets  
-- 🌾 Model climate risk and production challenges for farmers  
-- 💰 Build financial models and market forecasts to guide decision-making  
-- 🔍 Solve complex problems and turn messy data into actionable insights
-- 📈 Build marketing strategies for small businesses and farmers
-- 🌱 Advocate for smart agriculture in Zambia
+- Mathematical modelling and optimisation
+- Quantitative analysis and statistical modelling
+- Simulation and scenario analysis
+- Forecasting and decision-making under uncertainty
+- Agricultural systems and commodity market analysis
+- Food supply chain and operational research
 
 ## 📫 Let’s Connect
 
