@@ -7,7 +7,7 @@ Shimanga Mubitana focuses on mathematical modelling, optimisation and data-drive
 ## 📁 My Portfolios
 
 **Research Portfolio**  
-👉 [Visit Site]([https://shimanga.github.io/Research-portfolio/])
+👉 [Visit Site](https://shimanga.github.io/Research-portfolio/)
 
 **Marketing Portfolio**  
 👉 [Visit Site](https://shimanga.github.io/Marketing-Portfolio))
